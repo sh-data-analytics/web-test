@@ -8,4 +8,6 @@ body {
   background-color: #F9F1F4;
   font-family: Arial, sans-serif;
   color: #303039;
+  margin: 0;
+  padding: 40px;
 }
