@@ -3,3 +3,9 @@ h1 {
   font-size: 32px;
   text-align: center;
 }
+
+body {
+  background-color: #F9F1F4;
+  font-family: Arial, sans-serif;
+  color: #303039;
+}
