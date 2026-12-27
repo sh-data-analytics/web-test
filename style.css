@@ -30,4 +30,8 @@ body {
   .conteneur {
     flex-direction: column;
   }
+  
+  body {
+    padding: 20px;
+  }
 }
