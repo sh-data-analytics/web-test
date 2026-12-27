@@ -32,6 +32,11 @@ a {
   font-weight: bold;
 }
 
+a:hover {
+  color: #80506A;
+  text-decoration: underline;
+}
+    
 @media (max-width: 600px) {
   .conteneur {
     flex-direction: column;
